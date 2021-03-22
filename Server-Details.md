@@ -1,6 +1,6 @@
-# Welcome to the Hipaas Documentation wiki!
+# Welcome to the Hipaas documentation wiki!
 
-## Linux server enviornments:
+## Linux server environments:
 
 * Development(Dev) Server
 * QA Server
@@ -15,7 +15,7 @@
 | Arizona (AZ)  | Mansi Kariya & Ashwini |
 | Newyork (NY) | |
 | (K)Y | |
-| Megellen | |
+| Magellan | |
 
 ## Python Team POC
 
@@ -211,13 +211,89 @@
 
 ***
 
+## 3. Project Name - Megellan
 
-## 3. Molina Machines 
+### Staging Server (Backend)
+
+**(DC10HIPAASAQL03)**
+
+> * ` 	Server : DC10HIPAASAQL03`
+> * ` 	Purpose : File uploading`
+> * ` 	Username : RaaviSri`
+> * ` 	Password : 00000`
+> * ` 	File upload location : /mnt/MCC/Enrollment_Files/`
+> * ` 	Code location outside container : /home/RaaviSri/EDI_Staging/`
+
+
+### Docker
+
+> * ` 	Docker YML file location - `
+
+
+### Frontend
+
+> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Neo4j url : `
+> * ` 	Neo4j username : neo4j`
+> * ` 	Neo4j password : hipaas2`
+> * ` 	COM_NAME : `
+> * ` 	COM_ID : `
+> * ` 	Frontend Url : http://10.229.4.246:30104/`
+> * ` 	Frontend username : hpsmolinaenrollment@hipaas.com`
+> * ` 	Frontend password : 00000`
+
+### SQL Database
+
+> * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
+> * ` 	SQL database server : DC30Q56UN1DQW01, DC30Q56UN1DQW02`
+> * ` 	SQL database username : hipaas`
+> * ` 	SQL database password : `
+> * ` 	Database name : QNXT_PLANDATA_UNV_SIT, QNXT_ELIGPROC_UNV, MMW_STG`
+
+### QA Server (Backend)
+
+**(  )**
+
+> * ` 	Server : `
+> * ` 	Purpose : `
+> * ` 	Username : RaaviSri`
+> * ` 	Password : 00000`
+> * ` 	File upload location : `
+> * ` 	Code location (Sprint 1) outside container : `
+> * ` 	Code location (Sprint 2) outside container : `
+
+### Docker
+
+> * ` 	Docker YML file location - `
+
+
+### Frontend
+
+> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Neo4j url : `
+> * ` 	Neo4j username : neo4j`
+> * ` 	Neo4j password : hipaas2`
+> * ` 	COM_NAME : ARIZONA`
+> * ` 	COM_ID : `
+> * ` 	Frontend Url :  `
+> * ` 	Frontend username : `
+> * ` 	Frontend password : `
+
+### SQL Database
+
+> * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
+> * ` 	SQL database server : `
+> * ` 	SQL database username : hipaas`
+> * ` 	SQL database password : `
+> * ` 	Database name : `
+
+
+# Molina Machines 
 
 > * ` 	Machine 1 : DC01BZEDAPDWV23`
 > * ` 	Machine 2 : DC01BZEDAPDWV22`
 
-## POC to access above machines
+## POC to access the above machines
 
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
