@@ -2,13 +2,13 @@ Welcome to the Hipaas Documentation wiki!
 
 **1.** **HPS-DEV**
 
-	***** HPS-DEV LINUX SERVER'S *****
+	> ***** HPS-DEV LINUX SERVER'S *****
 
-	- SERVER : DC10HIPAASAUL02 
-	- PURPOSE : File uploading
-	- USERNAME : RaaviSri
-	- PASSWORD : Sri@9491#
-	- FILE UPLOAD PATH : /mnt/HPS/Enrollment_Files
+> 	- SERVER : DC10HIPAASAUL02 
+> 	- PURPOSE : File uploading
+> 	- USERNAME : RaaviSri
+> 	- PASSWORD : Sri@9491#
+> 	- FILE UPLOAD PATH : /mnt/HPS/Enrollment_Files
 
 	- SERVER : DC10HIPAASAUL03 
 	- PURPOSE : Code
