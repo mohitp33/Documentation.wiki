@@ -5,6 +5,7 @@
 * Development(Dev) Server
 * QA Server
 * Staging Server
+* User Acceptance Testing (UAT) Server
 * Production(Prod) Server
 
 ## Projects & Teams
@@ -17,7 +18,7 @@
 | (K)Y | |
 | Magellan | |
 
-## Python Team POC
+## Python Team
 
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
@@ -29,7 +30,7 @@
 | Ashwini Dhage | ashwini.dhage@hipass.com | Developer |
 
 
-## Deployment (DevOps) Team POC
+## Deployment (DevOps) Team
 
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
@@ -37,14 +38,14 @@
 | Yogesh Chavan | yogesh.chavan@hipaas.com | Devops |
 
 
-## Testing Team POC
+## Testing Team
 
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
 | Shital Patil | shital.patil@hipaas.com | Tester |
 
 
-## Frontend Team POC
+## Frontend Team
 
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
