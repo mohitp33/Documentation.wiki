@@ -131,6 +131,36 @@
 > * ` 	Password : 00000`
 > * ` 	Database name : QNXT_ELIGPROC_CA_REB, QNXT_PLANDATA_CA_REB`
 
+MOHITTTT
+
+### UAT (User Acceptance Testing) Server (Backend)
+* DC10HIPAASAUL04
+
+### DC10HIPAASAUL04
+> * ` 	Purpose : Sprint 1 & Sprint 2 code`
+> * ` 	Username : RaaviSri`
+> * ` 	Password : 00000`
+> * ` 	File upload location : /home/RaaviSri/ProcessEDI/ProcessEDI/`
+
+### Frontend
+
+> * ` 	Maintainer : Vaibhav Ghatolkar`
+> * ` 	Neo4j url : 10.229.36.52:7687`
+> * ` 	Neo4j username : neo4j`
+> * ` 	Neo4j password : hipaas2`
+> * ` 	Frontend url : `
+> * ` 	Frontend username : `
+> * ` 	Frontend password : 00000`
+
+### Database
+
+> * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
+> * ` 	Database server : DC30HPSQDDW02`
+> * ` 	Password : 00000`
+> * ` 	Database name : QNXT_ELIGPROC_CA_REB, QNXT_PLANDATA_CA_REB`
+
+PAWARRRRR
+
 
 ## 2. Project Name - Arizona (AZ)
  
