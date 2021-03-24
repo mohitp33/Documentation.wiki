@@ -154,9 +154,9 @@
 ## 2. Project Name - Arizona (AZ)
  
 ### Arizona Development Server
-*DC10HIPAASAUL02
+* DC10HIPAASAUL02
 
-###DC10HIPAASAUL02
+### DC10HIPAASAUL02
 > * ` 	Purpose : Sprint 1 & Sprint 2 both on same server`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -182,9 +182,9 @@
 
 
 ### Arizona QA Server
-*DC10HIPAASDQL05
+* DC10HIPAASDQL05
 
-###DC10HIPAASDQL05
+### DC10HIPAASDQL05
 > * ` 	Purpose : Sprint 1 & Sprint 2 both on same server`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -211,9 +211,9 @@
 ## 3. Project Name - Megellan
 
 ### Megellan Staging Server
-*DC10HIPAASAQL03
+* DC10HIPAASAQL03
 
-###DC10HIPAASAQL03
+### DC10HIPAASAQL03
 > * ` 	Purpose : File uploading`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -238,9 +238,9 @@
 
 ### Megellan QA Server
 
-* Servername
+* (Servername)
 
-### Servername
+### (Servername)
 > * ` 	Purpose : `
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -269,7 +269,7 @@
 > * ` 	Machine 1 : DC01BZEDAPDWV23`
 > * ` 	Machine 2 : DC01BZEDAPDWV22`
 
-## POC to access the above machines
+## Contact
 
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
