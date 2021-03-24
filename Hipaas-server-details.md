@@ -13,7 +13,7 @@
 | HPS  | Raja Mishra  |
 | Arizona (AZ)  | Mansi Kariya & Ashwini Dhage|
 | Newyork (NY) | |
-| (K)Y | |
+| (KY) | |
 | Magellan | |
 
 ## Python Team
