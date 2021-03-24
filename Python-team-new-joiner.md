@@ -39,9 +39,9 @@ This page is for new joiners in the python team.
 
 # Local machine setup & installation
 
-### Please go through the details below & the installation process which needs to be done on your machine.
+### Go through the details below & the installation process which needs to be done on your machine.
 
-### For Windows Machine 
+### 1. For Windows Machine 
 * `Slack`
 * `Teams`
 * `Zoom`
@@ -55,7 +55,7 @@ This page is for new joiners in the python team.
 
 ***
 
-### For Linux Machine 
+### 2. For Linux Machine 
 * `Linux(Ubuntu20 or latest) if using direct as host machine`
 * `Slack`
 * `Teams`
@@ -72,11 +72,11 @@ This page is for new joiners in the python team.
 > * ` 	Server Hostname : 10.0.1.65 for process 837 & 835 (merged) frontend on 10.0.1.65.`
 > * `   Server Hostname: 10.0.1.66 for process 834.`
 
-### Download below Pem Key attached in your email to your preferred location.
+### 1. Download below Pem Key attached in your email to your preferred location.
 1. BsupergoodV.pem
 2. HIPAAS_OFFSHORE.pem
         
-### Generate VPN Username & password from Yogesh Chavan (yogesh.chavan@hipaas.com)
+### 2. Generate VPN Username & password from Yogesh Chavan (yogesh.chavan@hipaas.com)
 
 * Step1: Access the below link with your username & password.
   - https://54.189.225.135:943/?src=connect
@@ -90,12 +90,19 @@ This page is for new joiners in the python team.
 * Step4: Execute the below command to access the server (65 * 66)
   - ssh -i BsupergoodV.pem centos@10.0.1.66
         
-### Below commands only if needed:
+### 3. Below commands only if needed:
  - openvpn --config client.ovpn --auth-user-#pass
  - To start a session - openvpn3 session-start --config client.ovpn
 
-### Enrollment Teams Discussion Call (9.30 am India time) daily 
+### 4. Enrollment Teams Discussion Call (9.30 am India time) daily 
 **Link :** https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGJlMmUxZmMtMDIzNS00ZWI1LThlMjEtNThmNTViYTAzYWFh%40thread.v2/0?context=%7b%22Tid%22%3a%226c8f98e3-7080-4ca8-a87f-448a1068c3e6%22%2c%22Oid%22%3a%22d7960d3d-7004-46ab-aeab-8c8f10932660%22%7d
 
+***
 
+# Molina Laptop
 
+**Contact Person**
+
+1. Mansi Kariya mansi.kariya@hipaas.com
+2. Brian Vicente brian.vicente@hipaas.com
+3. Rohith Nampally rohith.nampally@hipaas.com 
