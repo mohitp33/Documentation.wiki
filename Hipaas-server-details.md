@@ -1,7 +1,6 @@
 # Welcome to the Hipaas documentation wiki!
 
 ## Linux server environments:
-
 * Development(Dev) Server
 * QA Server
 * Staging Server
@@ -9,17 +8,15 @@
 * Production(Prod) Server
 
 ## Projects & Teams
-
 | Project Name  | Maintainer |
 | ------------- | ------------- |
 | HPS  | Raja Mishra  |
-| Arizona (AZ)  | Mansi Kariya & Ashwini |
+| Arizona (AZ)  | Mansi Kariya & Ashwini Dhage|
 | Newyork (NY) | |
 | (K)Y | |
 | Magellan | |
 
 ## Python Team
-
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
 | Brian Vicente | brian.vicente@hipaas.com |  |
@@ -31,7 +28,6 @@
 
 
 ## Deployment (DevOps) Team
-
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
 | Sriteja Raavi | sriteja.raavi@hipaas.com | Devops |
@@ -39,25 +35,32 @@
 
 
 ## Testing Team
-
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
 | Shital Patil | shital.patil@hipaas.com | Tester |
 
 
 ## Frontend Team
-
 | Name  | Email |  |
 | ------------- | ------------- | ------------- |
-| Vaibhav Ghorpade | vaibhav.ghorpade@hipaas.com | UI Developer | 
+| Vaibhav Ghatolkar | vaibhav.ghatolkar@hipaas.com | UI Developer | 
 
+### Docker Commands
+
+> * ` docker ps ` - List all running containers
+> * ` docker images ` - Show container image
+> * ` docker stop <container id>` - Stops the container for that particular id 
+> * ` docker rmi -f <image name>` - To delete the container image
+> * ` docker exec -it <container id> /bin/bash` - You can enter running docker container
+> * ` docker logs <container id>` - To check container logs (NOTE : This command to be executed outside container)
 
 ## 1. Project Name - HPS 
  
-### Development Server (Backend)
-
+### HPS Development Server
 * DC10HIPAASAUL02
 * DC10HIPAASAUL03
+
+### For COM_NAME, COM_ID, and other details refer to `docker-compose.yml` outside container
 
 ### DC10HIPAASAUL02
 > * ` 	Purpose : Sprint 1 code file uploading`
@@ -71,35 +74,27 @@
 > * ` 	Password : 00000`
 > * ` 	Code location : /home/RaaviSri/process_member_hps/ProcessEDI/Sprint_2/process_member_hps`
 
-
-### Docker
-
-> * ` 	PENDING `
-
 ### Frontend
-
-> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : 10.229.36.13:7474`
 > * ` 	Neo4j username : neo4j`
 > * ` 	Neo4j password : hipaas2`
-> * ` 	Frontend Url : 10.229.36.13:30104 `
+> * ` 	Frontend url : 10.229.36.13:30104 `
 > * ` 	Frontend Username : hpsmolinaenrollment@hipaas.com`
 > * ` 	Frontend Password : 00000`
 
 ### Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
 > * ` 	Database server : DC30HPSQDDW01`
+> * ` 	Username : hipaas`
 > * ` 	Password : 00000`
 > * ` 	Database name : QNXT_ELIGPROC_CA_REB, QNXT_PLANDATA_CA_REB`
 
-
-***
-
-
-### QA Server (Backend)
+### HPS QA Server
 * DC10HIPAASADL02
 * DC10HIPAASADL03
+
+### For COM_NAME, COM_ID, and other details refer to `docker-compose.yml` outside container
 
 ### DC10HIPAASADL02
 > * ` 	Purpose : Sprint 1 code file uploading`
@@ -115,8 +110,7 @@
 
 
 ### Frontend
-
-> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : http://10.229.4.247:7474/browser/`
 > * ` 	Neo4j username : neo4j`
 > * ` 	Neo4j password : hipaas2`
@@ -125,15 +119,13 @@
 > * ` 	Frontend password : 00000`
 
 ### Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
 > * ` 	Database server : DC30HPSQDDW02`
+> * ` 	Username : hipaas`
 > * ` 	Password : 00000`
 > * ` 	Database name : QNXT_ELIGPROC_CA_REB, QNXT_PLANDATA_CA_REB`
 
-MOHITTTT
-
-### UAT (User Acceptance Testing) Server (Backend)
+### HPS UAT (User Acceptance Testing) Server (Backend)
 * DC10HIPAASAUL04
 
 ### DC10HIPAASAUL04
@@ -143,7 +135,6 @@ MOHITTTT
 > * ` 	File upload location : /home/RaaviSri/ProcessEDI/ProcessEDI/`
 
 ### Frontend
-
 > * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : 10.229.36.52:7687`
 > * ` 	Neo4j username : neo4j`
@@ -153,22 +144,19 @@ MOHITTTT
 > * ` 	Frontend password : 00000`
 
 ### Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
-> * ` 	Database server : DC30HPSQDDW02`
+> * ` 	Database server : DC10HPSQDUW02`
+> * ` 	Username : hipaas`
 > * ` 	Password : 00000`
-> * ` 	Database name : QNXT_ELIGPROC_CA_REB, QNXT_PLANDATA_CA_REB`
-
-PAWARRRRR
+> * ` 	Database name : QNXT_PLANDATA_CA_REB_INB`
 
 
 ## 2. Project Name - Arizona (AZ)
  
-### Development Server (Backend)
+### Arizona Development Server
+*DC10HIPAASAUL02
 
-**(DC10HIPAASAUL02)**
-
-> * ` 	Server : DC10HIPAASAUL02`
+###DC10HIPAASAUL02
 > * ` 	Purpose : Sprint 1 & Sprint 2 both on same server`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -176,25 +164,16 @@ PAWARRRRR
 > * ` 	Code location (Sprint 1) outside container : /home/RaaviSri/az_edi_staging/AZ_EDI_Staging`
 > * ` 	Code location (Sprint 2) outside container : /home/RaaviSri/az_process_edi/AZ_ProcessEDI`
 
-### Docker
-
-> * ` 	Docker YML file location - /home/Mansi/Arizona/backup_files/docker-compose.yml`
-
-
 ### Frontend
-
-> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : http://10.229.36.52:7474`
 > * ` 	Neo4j username : neo4j`
 > * ` 	Neo4j password : hipaas2`
-> * ` 	COM_NAME : ARIZONA`
-> * ` 	COM_ID : 2aa3885724e1a8e07cc38a9ab87def6f35c1100e75af8f9666e4efa550229191`
 > * ` 	Frontend Url :  `
 > * ` 	Frontend username : hpsmolinaenrollment@hipaas.com`
 > * ` 	Frontend password : 00000`
 
 ### SQL Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
 > * ` 	SQL database server : DC30Q56UN1DDW01`
 > * ` 	SQL database username : hipaas`
@@ -202,11 +181,10 @@ PAWARRRRR
 > * ` 	Database name : QNXT_PLANDATA_NM`
 
 
-### QA Server (Backend)
+### Arizona QA Server
+*DC10HIPAASDQL05
 
-**(DC10HIPAASDQL05)**
-
-> * ` 	Server : DC10HIPAASDQL05`
+###DC10HIPAASDQL05
 > * ` 	Purpose : Sprint 1 & Sprint 2 both on same server`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -214,78 +192,55 @@ PAWARRRRR
 > * ` 	Code location (Sprint 1) outside container : /home/RaaviSri/AZ_Staging/EDI_Staging_AZ`
 > * ` 	Code location (Sprint 2) outside container : /home/RaaviSri/AZ_ProcessEDI/ProcessEDI_AZ`
 
-### Docker
-
-> * ` 	Docker YML file location - `
-
-
 ### Frontend
-
-> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : `
 > * ` 	Neo4j username : neo4j`
 > * ` 	Neo4j password : hipaas2`
-> * ` 	COM_NAME : ARIZONA`
-> * ` 	COM_ID : `
 > * ` 	Frontend Url :  `
 > * ` 	Frontend username : hpsmolinaenrollment@hipaas.com`
 > * ` 	Frontend password : 00000`
 
 ### SQL Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
 > * ` 	SQL database server : `
 > * ` 	SQL database username : hipaas`
 > * ` 	SQL database password : `
 > * ` 	Database name : `
 
-
-***
-
 ## 3. Project Name - Megellan
 
-### Staging Server (Backend)
+### Megellan Staging Server
+*DC10HIPAASAQL03
 
-**(DC10HIPAASAQL03)**
-
-> * ` 	Server : DC10HIPAASAQL03`
+###DC10HIPAASAQL03
 > * ` 	Purpose : File uploading`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
 > * ` 	File upload location : /mnt/MCC/Enrollment_Files/`
 > * ` 	Code location outside container : /home/RaaviSri/EDI_Staging/`
 
-
-### Docker
-
-> * ` 	Docker YML file location - `
-
-
 ### Frontend
-
-> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : `
 > * ` 	Neo4j username : neo4j`
 > * ` 	Neo4j password : hipaas2`
-> * ` 	COM_NAME : `
-> * ` 	COM_ID : `
 > * ` 	Frontend Url : http://10.229.4.246:30104/`
 > * ` 	Frontend username : hpsmolinaenrollment@hipaas.com`
 > * ` 	Frontend password : 00000`
 
 ### SQL Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
 > * ` 	SQL database server : DC30Q56UN1DQW01, DC30Q56UN1DQW02`
 > * ` 	SQL database username : hipaas`
 > * ` 	SQL database password : `
 > * ` 	Database name : QNXT_PLANDATA_UNV_SIT, QNXT_ELIGPROC_UNV, MMW_STG`
 
-### QA Server (Backend)
+### Megellan QA Server
 
-**(  )**
+* Servername
 
-> * ` 	Server : `
+### Servername
 > * ` 	Purpose : `
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
@@ -293,25 +248,16 @@ PAWARRRRR
 > * ` 	Code location (Sprint 1) outside container : `
 > * ` 	Code location (Sprint 2) outside container : `
 
-### Docker
-
-> * ` 	Docker YML file location - `
-
-
 ### Frontend
-
-> * ` 	Maintainer : Vaibhav Ghorpade`
+> * ` 	Maintainer : Vaibhav Ghatolkar`
 > * ` 	Neo4j url : `
 > * ` 	Neo4j username : neo4j`
 > * ` 	Neo4j password : hipaas2`
-> * ` 	COM_NAME : ARIZONA`
-> * ` 	COM_ID : `
 > * ` 	Frontend Url :  `
 > * ` 	Frontend username : `
 > * ` 	Frontend password : `
 
 ### SQL Database
-
 > * ` 	Maintainer : Sriteja Raavi, Yogesh Chavan`
 > * ` 	SQL database server : `
 > * ` 	SQL database username : hipaas`
@@ -320,7 +266,6 @@ PAWARRRRR
 
 
 # Molina Machines 
-
 > * ` 	Machine 1 : DC01BZEDAPDWV23`
 > * ` 	Machine 2 : DC01BZEDAPDWV22`
 
@@ -330,11 +275,3 @@ PAWARRRRR
 | ------------- | ------------- | ------------- |
 | Kaustubh Deokule | kaustubh.deokule@hipaas.com | | 
 
-
-
-## 5. Deployment on Jenkins.
-      (PENDING)
-
-
-5. Magellan Stagging
-      (PENDING)
