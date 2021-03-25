@@ -154,9 +154,9 @@
 ## 2. Project Name - Arizona (AZ)
  
 ### Arizona Development Server
-* DC10HIPAASAUL02
+* DC10HIPAASAQL03
 
-### DC10HIPAASAUL02
+### DC10HIPAASAQL03
 > * ` 	Purpose : Sprint 1 & Sprint 2 both on same server`
 > * ` 	Username : RaaviSri`
 > * ` 	Password : 00000`
