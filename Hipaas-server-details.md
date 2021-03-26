@@ -53,6 +53,7 @@
 > * ` docker rmi -f <image name>` - To delete the container image
 > * ` docker exec -it <container id> /bin/bash` - You can enter running docker container
 > * ` docker logs <container id>` - To check container logs (NOTE : This command to be executed outside container)
+> * ` docker-compose up -d` - To start the container (This command to be executed where correct docker file is located)
 
 ## 1. Project Name - HPS 
  
